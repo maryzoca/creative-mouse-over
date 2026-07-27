@@ -47,6 +47,14 @@ body{
     -webkit-text-stroke: 1px #fff;
     z-index: 2;
     clip-path: circle(0px at var(--x) var(--y));
-    transition: clip path 0.1;
-    background: url ();
+    transition: clip-path 0.1;
+    background:url(pexels-king-31120842.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner:hover::after{
+    clip-path: circle(250px at var(--x) var(--y));
 }
